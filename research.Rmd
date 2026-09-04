@@ -48,6 +48,7 @@ output:
 1. *She Works Hard for the Money: Debt Burden and Labour Supply in India*, with C. J. Nordman.
     - WP available on HAL <[hal-05553769](https://hal.science/hal-05553769)>
 1. *Social Proximity and Loan Terms: Evidence from Informal Credit Markets in Rural India*, wth D. Girollet.
+    - WP available on HAL <[hal-05701286](https://hal.science/hal-05701286)>
 1. *Do Debt Traps Exist? Household and Individual Debt Burden Dynamics and Land Ownership in Rural India*
 
 
