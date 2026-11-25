@@ -10,6 +10,8 @@ output:
 ## Publications in peer-reviewed journals
 
 
+1. Natal, A. (2026). Tangled Up in Debt: Household Debt Rollover and Expenditures in Rural India. *Development and Change*.
+    - Preprint available on HAL <[hal-05612042](https://hal.science/hal-05612042)>
 1. Natal, A., & Girollet, D. (2026). Social Proximity and Loan Terms: Evidence from Informal Credit Markets in Rural India. *Journal of Development Studies*.
     - Preprint available on HAL <[hal-05701286](https://hal.science/hal-05701286)>
 1. Natal, A., & Girollet, D. (2026). How Personality Traits Interact with Social Identity in the Formation of Social Networks? A Case Study in South India. *Review of Social Economy*.
@@ -29,6 +31,7 @@ output:
 1. Guérin, I., Michiels, S., Natal, A., Nordman, C. J., & Venkatasubramanian, G. (2022). Surviving Debt and Survival Debt in Times of Lockdown. *Economic & Political Weekly, 57*(1), 41–49.
     - Preprint version available on HAL <[hal-03509592](https://hal.science/hal-03509592)>
 
+
 ## Book chapters
 
 1. Natal, A., & Nordman, C. J. (2026). Inégalités de Revenu, Caste et Mobilité en Inde Rurale : Dix Ans de Transformations au Tamil Nadu. In A. Tizziani, I. Georges, R. Chevrillon-Guibert, & R. Hawi (Eds.), *Les Angles Morts des Inégalités: Dialogues disciplinaires, territoriales et thématiques dans les Suds*. IRD Editions. (forthcoming)
@@ -41,8 +44,6 @@ output:
 
 ## Submitted
 
-1. *Tangled Up in Debt: Household Debt Rollover and Expenditures in Rural India*.
-    - WP available on HAL <[hal-05612042](https://hal.science/hal-05612042)>
 1. *The Invisible Household Debt in the Global South: Evidence from India*.
     - WP available on HAL <[hal-05617256](https://hal.science/hal-05617256)>
 1. *How Many Indebted Households Worldwide? A Global Estimate of Everyday Household Debt*, with I. Guérin.
